@@ -1,0 +1,292 @@
+{
+  "1": {
+    "name": "Sarawak Laksa",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_01.jpg"
+  },
+  "2": {
+    "name": "Laksa Special Prawn",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_02.jpg"
+  },
+  "3": {
+    "name": "Laksa Chicken",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_03.jpg"
+  },
+  "4": {
+    "name": "Curry Mee",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_04.jpg"
+  },
+  "5": {
+    "name": "Laksa + Egg",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_05.jpg"
+  },
+  "6": {
+    "name": "Laksa Vegetarian",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_06.jpg"
+  },
+  "7": {
+    "name": "Kolo Mee Original",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_07.jpg"
+  },
+  "8": {
+    "name": "Kolo Mee Special",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_08.jpg"
+  },
+  "9": {
+    "name": "Kampua Mee",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_09.jpg"
+  },
+  "10": {
+    "name": "Wonton Mee",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_10.jpg"
+  },
+  "11": {
+    "name": "Mee Goreng",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_11.jpg"
+  },
+  "12": {
+    "name": "Mee Pok",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_12.jpg"
+  },
+  "13": {
+    "name": "Ayam Pansuh",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_13.jpg"
+  },
+  "14": {
+    "name": "Ayam Pansuh Set",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_14.jpg"
+  },
+  "15": {
+    "name": "Chicken Satay",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_15.jpg"
+  },
+  "16": {
+    "name": "Grilled Chicken Rice",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_16.jpg"
+  },
+  "17": {
+    "name": "Grilled Wings",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_17.jpg"
+  },
+  "18": {
+    "name": "Fish Soup",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_18.jpg"
+  },
+  "19": {
+    "name": "Nasi Lemak Ayam",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_19.jpg"
+  },
+  "20": {
+    "name": "Nasi Goreng Kampung",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_20.jpg"
+  },
+  "21": {
+    "name": "Nasi Ayam",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_21.jpg"
+  },
+  "22": {
+    "name": "Nasi Kerabu",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_22.jpg"
+  },
+  "23": {
+    "name": "Nasi Sambal",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_23.jpg"
+  },
+  "24": {
+    "name": "Nasi Biryani",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_24.jpg"
+  },
+  "25": {
+    "name": "Midin Belacan",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_25.jpg"
+  },
+  "26": {
+    "name": "Midin Garlic",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_26.jpg"
+  },
+  "27": {
+    "name": "Tofu & Mushroom",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_27.jpg"
+  },
+  "28": {
+    "name": "Vegetarian Rice",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_28.jpg"
+  },
+  "29": {
+    "name": "Vegetable Noodles",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_29.jpg"
+  },
+  "30": {
+    "name": "Tempeh Bowl",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_30.jpg"
+  },
+  "31": {
+    "name": "Kopi O",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_31.jpg"
+  },
+  "32": {
+    "name": "Kopi Susu",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_32.jpg"
+  },
+  "33": {
+    "name": "Teh C",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_33.jpg"
+  },
+  "34": {
+    "name": "Teh Tarik",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_34.jpg"
+  },
+  "35": {
+    "name": "Milo Ais",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_35.jpg"
+  },
+  "36": {
+    "name": "Iced Latte",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_36.jpg"
+  },
+  "37": {
+    "name": "Watermelon Juice",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_37.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Watermelon_juice_in_a_glass.jpg"
+  },
+  "38": {
+    "name": "Orange Juice",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_38.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Fresh_Orange_Juice.jpg"
+  },
+  "39": {
+    "name": "Mango Smoothie",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_39.jpg"
+  },
+  "40": {
+    "name": "Fresh Coconut",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_40.jpg"
+  },
+  "41": {
+    "name": "Lime Soda",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_41.jpg"
+  },
+  "42": {
+    "name": "Sirap Bandung",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_42.jpg"
+  },
+  "43": {
+    "name": "Kuih Lapis",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_43.jpg"
+  },
+  "44": {
+    "name": "Kuih Seri Muka",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_44.jpg"
+  },
+  "45": {
+    "name": "Pisang Goreng",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_45.jpg"
+  },
+  "46": {
+    "name": "Kaya Toast",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_46.jpg"
+  },
+  "47": {
+    "name": "Pandan Cake",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_47.jpg"
+  },
+  "48": {
+    "name": "Sweet Dessert Bowl",
+    "status": "representative",
+    "credit": "Representative real food photograph from the supplied sample photo library. Students can replace this image with a more exact local stall photograph in static/photos.",
+    "file": "menu_48.jpg"
+  }
+}

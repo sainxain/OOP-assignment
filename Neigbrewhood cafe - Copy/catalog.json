@@ -1,0 +1,206 @@
+{
+  "stalls": [
+    {
+      "id": 1,
+      "name": "NeighBrewHood Signature",
+      "zone": "Counter 1",
+      "prep_min": 12
+    },
+    {
+      "id": 2,
+      "name": "NeighBrewHood Pasta Kitchen",
+      "zone": "Counter 2",
+      "prep_min": 12
+    },
+    {
+      "id": 3,
+      "name": "NeighBrewHood Coffee and Tea",
+      "zone": "Counter 3",
+      "prep_min": 5
+    },
+    {
+      "id": 4,
+      "name": "NeighBrewHood Iced Refreshers",
+      "zone": "Counter 4",
+      "prep_min": 5
+    },
+    {
+      "id": 5,
+      "name": "NeighBrewHood Bakery and Cakes",
+      "zone": "Counter 5",
+      "prep_min": 7
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "stall_id": 1,
+      "name": "Nasi Lemak Ayam NeighBrewHood",
+      "price_sen": 1790,
+      "image": "dish_01.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Fragrant coconut rice served with crispy fried chicken, homemade sambal, cucumber, boiled egg, crispy anchovies, peanuts and caramelised onions."
+    },
+    {
+      "id": 2,
+      "stall_id": 1,
+      "name": "Nasi Lemak Biasa",
+      "price_sen": 890,
+      "image": "dish_02.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Coconut-infused rice served with fresh cucumber, boiled egg, crispy anchovies, peanuts and homemade sambal."
+    },
+    {
+      "id": 3,
+      "stall_id": 1,
+      "name": "Nasi Ayam Gepuk NeighBrewHood",
+      "price_sen": 1590,
+      "image": "dish_03.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Fettuccine tossed in a rich, creamy Alfredo sauce with butter and a trio of saut\u00e9ed mushrooms."
+    },
+    {
+      "id": 4,
+      "stall_id": 1,
+      "name": "Kueh Tiaw Goreng",
+      "price_sen": 1190,
+      "image": "dish_04.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Fettuccine tossed with Italian herbs and seasonings, topped with our signature marinated grilled chicken."
+    },
+    {
+      "id": 5,
+      "stall_id": 1,
+      "name": "Mee Goreng",
+      "price_sen": 1090,
+      "image": "dish_14.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Wok-fried yellow noodles tossed in savoury spiced sauce with vegetables, egg, and chicken."
+    },
+    {
+      "id": 6,
+      "stall_id": 1,
+      "name": "Chinese Fried Rice",
+      "price_sen": 1190,
+      "image": "dish_15.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Fragrant wok-tossed fried rice with diced vegetables, egg, and spring onions."
+    },
+    {
+      "id": 7,
+      "stall_id": 1,
+      "name": "Prawn Char Kuey Teow",
+      "price_sen": 1390,
+      "image": "dish_16.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Char-grilled flat rice noodles stir-fried with plump prawns, egg, chives, and bean sprouts."
+    },
+    {
+      "id": 8,
+      "stall_id": 2,
+      "name": "Creamy Fettuccine with Grilled Chicken",
+      "price_sen": 1790,
+      "image": "dish_05.jpg",
+      "stock": 40,
+      "tag": "pasta",
+      "description": "Fettuccine in a creamy sauce topped with our signature marinated grilled chicken."
+    },
+    {
+      "id": 9,
+      "stall_id": 2,
+      "name": "NeighBrewHood Chicken Chop",
+      "price_sen": 1890,
+      "image": "dish_06.jpg",
+      "stock": 40,
+      "tag": "pasta",
+      "description": "Fettuccine tossed in a creamy buttermilk sauce, topped with crispy fried chicken."
+    },
+    {
+      "id": 10,
+      "stall_id": 3,
+      "name": "Iced Caramel Macchiato",
+      "price_sen": 1090,
+      "image": "dish_07.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Chilled espresso layered with fresh milk and rich caramel drizzle."
+    },
+    {
+      "id": 11,
+      "stall_id": 3,
+      "name": "Iced Chocolate Special",
+      "price_sen": 1290,
+      "image": "dish_08.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Rich iced chocolate topped with whipped cream and cocoa drizzle."
+    },
+    {
+      "id": 12,
+      "stall_id": 3,
+      "name": "Iced Caramel Matcha",
+      "price_sen": 1290,
+      "image": "dish_09.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Premium whisked Uji matcha poured over chilled creamy milk."
+    },
+    {
+      "id": 13,
+      "stall_id": 3,
+      "name": "Iced Chocolate",
+      "price_sen": 1190,
+      "image": "dish_13.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Smooth double-shot espresso blended with sweet condensed and fresh milk over ice."
+    },
+    {
+      "id": 14,
+      "stall_id": 4,
+      "name": "Tropical Fruit Tea",
+      "price_sen": 890,
+      "image": "dish_10.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Freshly brewed black tea infused with zesty lemon slices."
+    },
+    {
+      "id": 15,
+      "stall_id": 4,
+      "name": "Iced Green Tea",
+      "price_sen": 890,
+      "image": "dish_17.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Chilled brewed Japanese green tea served lightly sweetened over ice."
+    },
+    {
+      "id": 16,
+      "stall_id": 5,
+      "name": "Strawberry Cheesecake",
+      "price_sen": 1290,
+      "image": "dish_11.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Creamy Basque-style caramelized cheesecake with a rich velvety center."
+    },
+    {
+      "id": 17,
+      "stall_id": 5,
+      "name": "Indulgence Triple Chococake",
+      "price_sen": 1390,
+      "image": "dish_12.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Moist dark Belgian chocolate sponge layered with silky chocolate ganache."
+    }
+  ]
+}

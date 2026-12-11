@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEIGHBREWHOOD | Cafe Ordering System</title><link rel="stylesheet" href="/static/style.css"><style>
+:root {
+  --bg: #FFFFFF;
+  --surface: #FAF7F2;
+  --card: #FFFFFF;
+  --ink: #2C1A12;
+  --muted: #6F584B;
+  --brand: #4A2C2A;
+  --brand-dark: #321C1A;
+  --accent: #8B5A2B;
+  --border: #E6DDD3;
+}
+body {
+  background-color: #FFFFFF !important;
+  color: #2C1A12 !important;
+}
+header.top {
+  background-color: #4A2C2A !important;
+  color: #FFFFFF !important;
+  border-bottom: 2px solid #8B5A2B !important;
+}
+header.top .brand,
+header.top .brand b,
+header.top .brand small,
+header.top nav button {
+  color: #FFFFFF !important;
+}
+header.top nav button:hover,
+header.top nav button.active {
+  background-color: #6B423E !important;
+  color: #FFFFFF !important;
+}
+.pill.primary,
+button.primary,
+.btn-primary {
+  background-color: #4A2C2A !important;
+  color: #FFFFFF !important;
+  border-color: #4A2C2A !important;
+}
+.pill.primary:hover,
+button.primary:hover {
+  background-color: #321C1A !important;
+}
+.pill.minor {
+  background-color: #FFFFFF !important;
+  color: #4A2C2A !important;
+  border: 1px solid #FFFFFF !important;
+}
+.card, article, .panel, .box {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E6DDD3 !important;
+  color: #2C1A12 !important;
+}
+footer {
+  background-color: #4A2C2A !important;
+  color: #FAF7F2 !important;
+}
+</style></head><body>
+<header class="top"><a href="#home" class="brand" data-page="home"><span class="mark">☕</span><span><b>NEIGHBREWHOOD</b><small>CAFE &amp; KITCHEN • COMFORT &amp; CRAVINGS</small></span></a><nav><button data-page="home">Discover</button><button data-page="menu">Explore menu</button><button data-page="orders">Track &amp; queue</button><button data-page="rewards">Rewards</button><button data-page="feedback">Ideas &amp; feedback</button><button data-page="help">Help</button></nav><div class="head-end"><button class="pill minor" data-page="staff">Staff desk</button><button class="pill primary" data-page="cart">Basket <span id="cartCount">0</span></button></div></header>
+<div id="toast" role="status" aria-live="polite"></div><main id="app"><section class="loader">Loading NeighBrewHood menu…</section></main><footer>☕ NEIGHBREWHOOD CAFE • Student demonstration only • Fictional stalls and prices • Payments are simulations</footer><script defer src="/static/app.js"></script></body></html>
